@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Header } from './components/Header';
 import { LocationInput } from './components/LocationInput';
 import { EnvironmentalDataSection } from './components/EnvironmentalData';
